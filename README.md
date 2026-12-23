@@ -1,26 +1,28 @@
 # Dr Yusuf Sarwar
 
-Founder, physician, and life sciences operator building startups at the intersection of healthcare, commercial strategy, and technology.
+Founder, physician, and healthcare strategy operator building startups at the intersection of medicine, technology, and venture capital.
 
-## What I do
+## Selected experience
 
-- Build and scale early-stage healthtech and life sciences businesses
-- Turn complex clinical and market problems into clear commercial opportunities
-- Help founders validate products, acquire customers, and develop go-to-market strategies
-- Bridge medicine, venture capital, and enterprise healthcare
+- **Founder & CEO** — Built a B2B healthtech SaaS company from inception; acquired for a high-five-figure sum
+- **Stealth Startup** — Drove sales at a two-person e-commerce SaaS startup, growing MRR 550% from £4k to £26k in three weeks
+- **L.E.K. Consulting** — Advising private equity and biotechnology clients on commercial due diligence and drug launch strategy
+- **General Catalyst** — Identified £317M in healthcare inefficiencies and developed six investment recommendations
+- **NHS** — Medical Doctor and healthcare operator across a surgical referral network serving more than one million people
 
-## Background
+## Focus
 
-- **Stealth Startup** — Account Executive, growing MRR from £4k to £26k in three weeks
-- **Startup Co-Founder & CEO** — Built a B2B healthtech SaaS platform and won a place on the Cambridge Judge Business School accelerator
-- **Freelance Medical Advisor** — Working with a Tier 1 VC-backed AI healthtech on product strategy and LLM pilots
-- **NHS** — Medical Doctor managing surgical referrals across a catchment of more than one million people
-- **Life sciences** — Experience across commercial due diligence, launch strategy, venture capital, and healthcare investment
+- Startup building and go-to-market
+- Healthtech and AI product strategy
+- Commercial due diligence
+- Pharmaceutical launch strategy
+- Healthcare venture capital
+- Translating clinical insight into scalable business opportunities
 
 ## Education
 
-- MPhil in Bioscience Enterprise, University of Cambridge
-- BMBS, University of Exeter
+- **MPhil, Bioscience Enterprise**, University of Cambridge
+- **MD (BMBS equivalent)**, University of Exeter
 
 ## Interests
 
