@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Yusuf Sarwar 👋
 
-<!--
-**dryusufsarwar/dryusufsarwar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile.
 
-Here are some ideas to get you started:
+I'm a developer interested in building thoughtful software and learning continuously.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- 🔭 Working on personal projects and improving my development skills
+- 🌱 Learning, experimenting, and refining my craft
+- 🤝 Open to interesting collaborations
+
+## Technologies
+
+I'm exploring tools across software development, automation, and web technologies.
